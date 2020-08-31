@@ -1,4 +1,4 @@
-{
+`{
 	"info": {
 		"_postman_id": "4ddfe19b-ebbe-41b7-9fca-9d4846f6a2d0",
 		"name": "ApiProduto",
@@ -153,4 +153,4 @@
 		}
 	],
 	"protocolProfileBehavior": {}
-}
+}`
